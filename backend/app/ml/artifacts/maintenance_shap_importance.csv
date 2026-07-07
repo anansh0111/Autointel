@@ -1,0 +1,20 @@
+,0
+batch_defect_rate,0.5435685146008276
+days_since_last_service,0.2731211208356098
+mileage,0.19170656438592382
+past_service_cost,0.09858390520537791
+past_service_count,0.054506471882491546
+age_days,0.04743803032531905
+model_name_Nova City,0.020554010407783124
+model_name_Nova Hybrid,0.01930390443267205
+model_name_Apex SUV,0.014118391985735973
+model_name_Volt SUV,0.011087497904658345
+model_name_Volt Sedan,0.010895052874748845
+model_name_Volt Compact,0.009436628347117941
+vehicle_type_ICE,0.008024990511508807
+model_name_Titan Truck,0.007184547468906663
+model_name_Cruiser Sedan,0.0069968644815004075
+vehicle_type_HYBRID,0.006948436698180513
+model_name_Cruiser Hatchback,0.006721469916213139
+model_name_Ranger Pickup,0.006417817136988593
+model_name_Ranger XL,0.0038535216205369247
